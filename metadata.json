@@ -1,0 +1,8 @@
+{
+  "name": "Golden Boy Productions",
+  "description": "The flagship application for Golden Boy Productions LLC, an Avant-Garde Editorial & Minimalist Mysticism platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
