@@ -6,7 +6,7 @@ export function SeoSchema() {
     "url": "https://goldenboyproductions.com",
     "founder": {
       "@type": "Person",
-      "name": "Robert Phillip Lazau"
+      "name": "Robert Lazau"
     },
     "description": "A premier multimedia intellectual property holding company focused on transmedia ecosystems and broadcast-ready pilot packages.",
     "hasOfferCatalog": {

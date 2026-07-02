@@ -36,7 +36,7 @@ export function KineticScrollHeader() {
         </h1>
         <div className="flex items-center justify-between w-full max-w-[50vw] mt-[4vw]">
           <span className="font-mono text-[10px] tracking-[0.3em] text-gold uppercase">Est. 2026</span>
-          <span className="font-mono text-[10px] tracking-[0.3em] text-gold uppercase">Robert Phillip Lazau</span>
+          <span className="font-mono text-[10px] tracking-[0.3em] text-gold uppercase">Robert Lazau</span>
           <span className="font-mono text-[10px] tracking-[0.3em] text-gold uppercase">Portland Oregon</span>
         </div>
         <h1 className="text-[14vw] leading-[0.8] tracking-tighter font-serif text-bone uppercase whitespace-nowrap mt-[2vw]">
