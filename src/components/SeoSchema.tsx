@@ -1,36 +1,31 @@
 export function SeoSchema() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "EntertainmentBusiness",
-    "name": "Golden Boy Productions LLC",
+    "@type": "Person",
+    "name": "Robert Phillip Lazau",
     "url": "https://goldenboyproductions.com",
-    "founder": {
-      "@type": "Person",
-      "name": "Robert Lazau"
+    "jobTitle": "Director, Producer, Consulting Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Golden Boy Productions LLC",
+      "url": "https://goldenboyproductions.com",
+      "description": "Engineering foundations for complex multimedia ecosystems, episodic content, and scalable media management."
     },
-    "description": "A premier multimedia intellectual property holding company focused on transmedia ecosystems and broadcast-ready pilot packages.",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "IP Archive",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "CreativeWork",
-            "name": "Project Alpha",
-            "description": "A broadcast-ready pilot package exploring transmedia storytelling."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "CreativeWork",
-            "name": "Project Beta",
-            "description": "An immersive cinematic experience leveraging proprietary generative models."
-          }
-        }
-      ]
-    }
+    "description": "Director, Producer, and Consulting Architect specializing in complex logistical coordination, team management, and foundational project execution for multimedia production ecosystems.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Portland",
+      "addressRegion": "OR",
+      "addressCountry": "US"
+    },
+    "knowsAbout": [
+      "Production Management",
+      "Episodic Content Development",
+      "Technical Direction",
+      "Creative Advisory",
+      "IP Insulation & Legal Frameworks",
+      "Crew Network Assembly"
+    ]
   };
 
   return (
